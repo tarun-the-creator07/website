@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Crown Kitchen | Contact Us</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="page-container">
+    <header class="site-header">
+      <a href="index.html" class="brand-lockup">
+        <img src="images/logo.svg" alt="Spice Crown Kitchen Logo" class="brand-logo">
+        <span class="brand-title">Spice Crown Kitchen</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="administration.html" class="nav-link">Administration</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <h1>Contact Us &amp; Reservations</h1>
+        <p>
+          Visit our courtyard dining hall, speak with our reservation desk, or book a table
+          online for family dinners and weekend celebrations.
+        </p>
+      </section>
+
+      <section class="contact-layout" aria-label="Contact Details and Booking Form">
+        <div class="contact-panel">
+          <h2>Reach Spice Crown Kitchen</h2>
+
+          <div class="contact-item">
+            <span class="contact-label">Restaurant Address</span>
+            <p class="contact-value">
+              214 Heritage Courtyard Avenue,<br>
+              Banjara Enclave, Anna Nagar,<br>
+              Chennai, Tamil Nadu - 600040
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Phone Numbers</span>
+            <p class="contact-value">
+              Table Reservations: <a href="tel:+914426218940">+91 44 2621 8940</a><br>
+              Catering &amp; Banquets: <a href="tel:+919790144380">+91 97901 44380</a>
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">E-mail Address</span>
+            <p class="contact-value">
+              General Desk: <a href="mailto:hello@spicecrownkitchen.com">hello@spicecrownkitchen.com</a><br>
+              Reservations: <a href="mailto:bookings@spicecrownkitchen.com">bookings@spicecrownkitchen.com</a>
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Opening Hours</span>
+            <p class="contact-value">
+              Monday - Friday: 11:00 AM - 10:00 PM<br>
+              Saturday: 11:00 AM - 11:00 PM<br>
+              Sunday: 12:00 PM - 10:00 PM
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-panel" id="booking">
+          <h2>Book a Table</h2>
+          <form class="booking-form" action="#booking" method="get">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guest-name">Full Name</label>
+                <input type="text" id="guest-name" name="name" placeholder="Enter your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="guest-email">E-mail</label>
+                <input type="email" id="guest-email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guest-phone">Phone Number</label>
+                <input type="tel" id="guest-phone" name="phone" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="form-group">
+                <label for="party-size">Number of Guests</label>
+                <select id="party-size" name="guests">
+                  <option value="2">2 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8+ Guests</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="visit-date">Preferred Date</label>
+                <input type="date" id="visit-date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="visit-time">Preferred Time</label>
+                <input type="time" id="visit-time" name="time" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="special-notes">Special Requests</label>
+              <textarea id="special-notes" name="notes" rows="3" placeholder="Courtyard seating, spice preference, or occasion notes"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Reserve Table</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-emblem-box">
+          <img src="images/logo.svg" alt="Spice Crown Kitchen Emblem">
+        </div>
+        <div class="footer-divider-area">
+          <hr class="footer-rule">
+        </div>
+      </div>
+      <p class="footer-credit">
+        Designed and Developed by <span class="footer-author">Tarun</span>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
